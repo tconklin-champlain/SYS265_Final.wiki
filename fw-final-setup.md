@@ -22,7 +22,7 @@
 1. We will not be using IPv6, respond no when asked about DHCP.
 1. Press <ENTER> to bypass IPv6 configuration
 1. When asked about HTTP for the GUI, respond no (we want to use secure https)
---
+---
 1. Select 2 again to configure the other Interface's IP Address
 1. Select 2 to pick the LAN interface
 1. We are not using DHCP
