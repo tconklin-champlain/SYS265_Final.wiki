@@ -33,7 +33,7 @@
 1. Press <ENTER> to bypass IPv6 configuration
 1. Do not enable a LAN DHCP Server
 1. Do not revert to HTTP
-
+>
 1. Navigate to firewall ip to finish setup
 * Navigate to 172.16.1.2 and complete the wizard
 > 💡 Be sure to uncheck "Block private networks from entering via WAN"
