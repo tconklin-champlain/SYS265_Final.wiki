@@ -1,7 +1,7 @@
 # Final project VM's
 ### P4ssw0rd:
 Ch@mpl@1n!21
-### Domain Admin/Name:
+### Domain Admin/Domain Name:
 * final-adm
 * grp3.local
 ###
