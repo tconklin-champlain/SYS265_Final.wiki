@@ -13,25 +13,26 @@
 * WAN = 10.0.17.106
 * LAN = 172.16.1.2
 > **Step BY Step**
-Select 2 to Set interface IP Address
-Select 1 again to pick the WAN interface
-Do not use DHCP for the WAN IPv4 address
-You are using a 24 bit subnet mask
-For the WAN, your upstream gateway is 10.0.17.2
-Use the gateway as your IPv4 name server as well
-We will not be using IPv6, respond no when asked about DHCP.
-Press <ENTER> to bypass IPv6 configuration
-When asked about HTTP for the GUI, respond no (we want to use secure https)
-Select 2 again to configure the other Interface's IP Address
-Select 2 to pick the LAN interface
-We are not using DHCP
-Your LAN IP Address is 10.0.5.2.  This is the same for every student.
-You are using a 24 bit subnet mask
-You do not have an upstream LAN gateway (you are the gateway for the LAN).  Press <ENTER>
-No DHCP
-Press <ENTER> to bypass IPv6 configuration
-Do not enable a LAN DHCP Server
-Do not revert to HTTP
+1. Select 2 to Set interface IP Address
+1. Select 1 again to pick the WAN interface
+1. Do not use DHCP for the WAN IPv4 address
+1. You are using a 24 bit subnet mask
+1. For the WAN, your upstream gateway is 10.0.17.2
+1. Use the gateway as your IPv4 name server as well
+1. We will not be using IPv6, respond no when asked about DHCP.
+1. Press <ENTER> to bypass IPv6 configuration
+1. When asked about HTTP for the GUI, respond no (we want to use secure https)
+--
+1. Select 2 again to configure the other Interface's IP Address
+1. Select 2 to pick the LAN interface
+1. We are not using DHCP
+1. Your LAN IP Address is 10.0.5.2.  This is the same for every student.
+1. You are using a 24 bit subnet mask
+1. You do not have an upstream LAN gateway (you are the gateway for the LAN).  Press <ENTER>
+1. No DHCP
+1. Press <ENTER> to bypass IPv6 configuration
+1. Do not enable a LAN DHCP Server
+1. Do not revert to HTTP
 
 1. Navigate to firewall ip to finish setup
 * Navigate to 172.16.1.2 and complete the wizard
