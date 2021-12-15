@@ -19,6 +19,7 @@
 1. Continue through deployment
 1. Sign in as Domain Admin
 ![DNS](https://cdn.discordapp.com/attachments/578082700825591811/920817701352521788/unknown.png)
+> Now Just do the same for DC2 and add any DNS records and they will be added to both automatically! 
 ### Adding a DNS record:
 1. Open DNS Manager
 1. Expand Foward Lookup Zones
