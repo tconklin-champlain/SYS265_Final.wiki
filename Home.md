@@ -7,7 +7,7 @@ Ch@mpl@1n!21
 ###
 | Name      | IP | OS |
 | ----------- | ----------- | ---------- |
-| [fw-final](fw final setup) | 172.16.1.2 | Pfsense |
+| [fw-final](fw) | 172.16.1.2 | Pfsense |
 | DC1 | 172.16.1.12 | Windows Server 2019 Core |
 | DC2 | 172.16.1.13 | Windows Server 2019 Core |
 | mgmt01 | 172.16.1.14 | Windows Server 2019 GUI |
