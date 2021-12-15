@@ -12,6 +12,7 @@
 1. Setup interface IP address
 * WAN = 10.0.17.106
 * LAN = 172.16.1.2
+```
 > **Step BY Step**
 1. Select 2 to Set interface IP Address
 1. Select 1 again to pick the WAN interface
@@ -33,7 +34,7 @@
 1. Press <ENTER> to bypass IPv6 configuration
 1. Do not enable a LAN DHCP Server
 1. Do not revert to HTTP
->
+```
 1. Navigate to firewall ip to finish setup
 * Navigate to 172.16.1.2 and complete the wizard
 > 💡 Be sure to uncheck "Block private networks from entering via WAN"
