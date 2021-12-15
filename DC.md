@@ -18,10 +18,10 @@
 1. Pick Active Directory Domain 
 1. Continue through deployment
 1. Sign in as Domain Admin
+![DNS](https://cdn.discordapp.com/attachments/578082700825591811/920817701352521788/unknown.png)
 ### Adding a DNS record:
 1. Open DNS Manager
 1. Expand Foward Lookup Zones
 1. Add a New Host on your domain<br> **OR**
 1. Expand Reverse Lookup Zones
 1. Add a New Zone
-![DNS](https://cdn.discordapp.com/attachments/578082700825591811/920817701352521788/unknown.png)
