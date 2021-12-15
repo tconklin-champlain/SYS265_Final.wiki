@@ -12,8 +12,9 @@
 1. Setup interface IP address
 * WAN = 10.0.17.106
 * LAN = 172.16.1.2
+---
+## **Step BY Step**
 ```
-> **Step BY Step**
 1. Select 2 to Set interface IP Address
 1. Select 1 again to pick the WAN interface
 1. Do not use DHCP for the WAN IPv4 address
