@@ -9,12 +9,6 @@ Creation
 Deletion
 1. Go into properties change accidental deletion
 1. Delete the OU
-
-Moving
-1. Drag and Drop
-
-Event Viewer
-1. Self explanatory
 ### OU Powershell
 ```
 # OU Creation
