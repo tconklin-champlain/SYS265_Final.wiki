@@ -11,7 +11,7 @@ Ch@mpl@1n!21
 | [DC1](DC) | 172.16.1.12 | Windows Server 2019 Core |
 | [DC2](DC) | 172.16.1.13 | Windows Server 2019 Core |
 | [mgmt01](mgmt01) | 172.16.1.14 | Windows Server 2019 GUI |
-| mgmt02 | 172.16.1.151 | Windows Server 2019 GUI |
+| [mgmt02](MGMT2 | 172.16.1.151 | Windows Server 2019 GUI |
 | dhcp1 | 172.16.1.10 | Centos 7 |
 | dhcp2 | 172.16.1.11 | Centos 7 |
 | wk1 | DHCP 172.16.1.100-.150 | Windows 10 Workstation |
