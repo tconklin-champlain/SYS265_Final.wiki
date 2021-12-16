@@ -1,2 +1,0 @@
-# MGMT2 BUILD
-
