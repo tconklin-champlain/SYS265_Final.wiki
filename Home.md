@@ -16,7 +16,7 @@ Ch@mpl@1n!21
 | dhcp2 | 172.16.1.11 | Centos 7 |
 | wk1 | DHCP 172.16.1.100-.150 | Windows 10 Workstation |
 | wk2 | DHCP 172.16.1.100-.150 | Windows 10 Workstation |
-| util | 172.16.1.15 | Centos 7 |
+| [util](util) | 172.16.1.15 | Centos 7 |
 | dfs1 |  | Windows Server 2019 Core |
 | dfs2 |  | Windows Server 2019 Core |
 | docker | 172.16.1.5 | Ubuntu 20.04 Cloud Server |
