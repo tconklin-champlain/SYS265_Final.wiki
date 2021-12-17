@@ -19,4 +19,4 @@ Ch@mpl@1n!21
 | [util](util) | 172.16.1.15 | [Centos 7](CentOS) |
 | dfs1 |  | Windows Server 2019 Core |
 | dfs2 |  | Windows Server 2019 Core |
-| docker | 172.16.1.5 | Ubuntu 20.04 Cloud Server |
+| docker | 172.16.1.5 | [Ubuntu 20.04 Cloud Server](mgmt02) |
