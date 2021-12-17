@@ -12,11 +12,11 @@ Ch@mpl@1n!21
 | [DC2](DC) | 172.16.1.13 | Windows Server 2019 Core |
 | [mgmt01](mgmt01) | 172.16.1.14 | Windows Server 2019 GUI |
 | [mgmt02](mgmt02) | 172.16.1.151 | Ubuntu 20.04 Cloud Server |
-| dhcp1 | 172.16.1.10 | Centos 7 |
-| dhcp2 | 172.16.1.11 | Centos 7 |
+| dhcp1 | 172.16.1.10 | [Centos 7](CentOS) |
+| dhcp2 | 172.16.1.11 | [Centos 7](CentOS) |
 | wk1 | DHCP 172.16.1.100-.150 | Windows 10 Workstation |
 | wk2 | DHCP 172.16.1.100-.150 | Windows 10 Workstation |
-| [util](util) | 172.16.1.15 | Centos 7 |
+| [util](util) | 172.16.1.15 | [Centos 7](CentOS) |
 | dfs1 |  | Windows Server 2019 Core |
 | dfs2 |  | Windows Server 2019 Core |
 | docker | 172.16.1.5 | Ubuntu 20.04 Cloud Server |
