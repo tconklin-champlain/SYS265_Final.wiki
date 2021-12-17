@@ -1,4 +1,4 @@
-## [AD GPO](https://docs.google.com/document/d/1usqLWl_T2wW8VGyDLfMXOUx4aYT1DeBVm0uT2bbR5N0/edit# "AD GPO")
+![Dfs](https://cdn.discordapp.com/attachments/578082700825591811/921259597229084692/unknown.png)## [AD GPO](https://docs.google.com/document/d/1usqLWl_T2wW8VGyDLfMXOUx4aYT1DeBVm0uT2bbR5N0/edit# "AD GPO")
 ## Digital File Storage setup
 ### OU GUI
 Creation
